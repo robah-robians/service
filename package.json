@@ -1,0 +1,16 @@
+{
+  "name": "fundipro",
+  "version": "1.0.0",
+  "description": "FundiPro - Professional Service Platform",
+  "scripts": {
+    "install-backend": "cd backend && npm install",
+    "start-backend": "cd backend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "create-admin": "cd backend && node utils/createAdmin.js",
+    "seed-services": "cd backend && node utils/seedServices.js",
+    "setup": "npm run install-backend && npm run create-admin && npm run seed-services"
+  },
+  "keywords": ["service", "marketplace", "platform"],
+  "author": "FundiPro Team",
+  "license": "ISC"
+}
